@@ -1,5 +1,7 @@
 # Time Series Forecasting
 
+What was known when a forecast was issued, and how far ahead must it reach? The methods below produce point forecasts, distributions and predictions across related series. The comparisons depend on the forecast horizon and the information available at each origin.
+
 ## Forecast targets and information
 
 - **Forecast origin and horizon** - Forecasts use information available at a stated origin to predict later observations. Evaluate the horizons actually needed; one-step accuracy need not identify the best multi-step forecaster. [Hyndman and Athanasopoulos 2021](<https://otexts.com/fpp3/toolbox.html> "Forecasting: Principles and Practice; book").
